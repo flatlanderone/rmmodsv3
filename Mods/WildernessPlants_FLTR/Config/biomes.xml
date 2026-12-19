@@ -1,0 +1,70 @@
+<RamblingMan>
+
+
+<!-- Mark up subbiomes -->
+
+<prepend xpath="/worldgeneration/biomes/biome[@name='pine_forest']/subbiome/decorations">
+
+	<decoration type="prefab" name="deco_remnant_wood_01" 				prob="1"/>
+</prepend>
+
+
+
+<!-- Add small chance of crops to default pine forest decorations.  -->
+
+<prepend xpath="/worldgeneration/biomes/biome[@name='pine_forest']/decorations">
+
+	<!-- Common: plantedMushroom3Harvest -->
+	<decoration type="block" blockname="plantedMushroom3Harvest" prob=".001" rotatemax="7"/>
+	
+	<!-- Rare -->
+	<decoration type="block" blockname="plantedCorn3Harvest" prob=".0003" rotatemax="7"/>
+	<decoration type="block" blockname="plantedPotato3Harvest" prob=".0001" rotatemax="7"/>
+	<decoration type="block" blockname="plantedPumpkin3Harvest" prob=".0001" rotatemax="7"/>
+
+	<decoration type="block" blockname="plantedBlueberry3Harvest" prob=".0001" rotatemax="7"/>
+	<decoration type="block" blockname="plantedCoffee3Harvest" prob=".0001" rotatemax="7"/>
+	<decoration type="block" blockname="plantedHop3Harvest" prob=".0001" rotatemax="7"/>
+
+	
+	<!-- Very rare: plantedGraceCorn3Harvest -->
+	<decoration type="block" blockname="plantedGraceCorn3Harvest" prob=".00005" rotatemax="7"/>
+	
+</prepend>
+
+
+<append xpath="/worldgeneration/biomes/biome/decorations">
+
+	<!-- <decoration type="block" blockname="plantedCotton3Harvest" prob=".01" rotatemax="7"/> -->
+<!-- 	<decoration type="block" blockname="plantedAloe3Harvest" prob=".01" rotatemax="7"/>
+	<decoration type="block" blockname="plantedBlueberry3Harvest" prob=".01" rotatemax="7"/>
+	<decoration type="block" blockname="plantedCoffee3Harvest" prob=".01" rotatemax="7"/>
+	<decoration type="block" blockname="plantedCorn3Harvest" prob=".01" rotatemax="7"/>
+	<decoration type="block" blockname="plantedGraceCorn3Harvest" prob=".01" rotatemax="7"/>
+	<decoration type="block" blockname="plantedHop3Harvest" prob=".01" rotatemax="7"/>
+	<decoration type="block" blockname="plantedMushroom3Harvest" prob=".01" rotatemax="7"/>
+	<decoration type="block" blockname="plantedPotato3Harvest" prob=".01" rotatemax="7"/>
+	<decoration type="block" blockname="plantedPumpkin3Harvest" prob=".01" rotatemax="7"/>
+	<decoration type="block" blockname="plantedSnowberry3Harvest" prob=".01" rotatemax="7"/>
+	<decoration type="block" blockname="plantedYucca3Harvest" prob=".01" rotatemax="7"/>
+ -->
+</append>
+
+<!-- plantedAloe3Harvest
+plantedBlueberry3Harvest
+plantedChrysanthemum3Harvest
+plantedCoffee3Harvest
+plantedCorn3Harvest
+plantedCotton3Harvest
+plantedGoldenrod3Harvest
+plantedGraceCorn3Harvest
+plantedHop3Harvest
+plantedMushroom3Harvest
+plantedPotato3Harvest
+plantedPumpkin3Harvest
+plantedSnowberry3Harvest
+plantedYucca3Harvest -->
+
+
+
+</RamblingMan>

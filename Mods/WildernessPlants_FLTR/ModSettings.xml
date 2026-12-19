@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<ModSettings version="2">
+<Global>
+<!-- <Tab name="WeaponPackSettings" displayKey="uiWeaponPackTab" tooltipKey="tipuiWeaponPackTab">
+<Description key="tipuiWeaponPackTab" />
+<Category name="VRPCategory" displayKey="uiVRPCategory" tooltipKey="tipVRPCategory">
+	<Description key="tipVRPCategory" />
+
+
+	<Switch name="Enable_IZY_VRP" displayKey="ui_Enable_IZY_VRP" type="string"  defaultValue="On">
+		<Description key="tip_Enable_IZY_VRP" />
+		<Buttons left="Off" right="On" />
+	</Switch>
+
+</Category>
+</Tab> -->
+
+</Global>
+</ModSettings>

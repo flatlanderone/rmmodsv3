@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+    <Name value="WildernessPlants" />
+    <DisplayName value="WildernessPlants" />
+    <Description value="WildernessPlants" />
+    <Author value="Flatlander" />
+    <Version value="3.4.0.100" />
+    <InternalVersion value="3.4.0.1.0.0" />
+	<SkipWithAntiCheat value="true" />
+	<Website value="https://github.com/flatlanderone/gunpack" />
+	<Icon value="Textures/RMM_ICON.png" />
+	<Banner value="Textures/RMM_BANNER.png" />
+</xml>
+
